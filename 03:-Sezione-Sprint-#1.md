@@ -1,6 +1,6 @@
 ## Goal
 
-TODO
+L'obbiettivo dello sprint è permettere all'utente normale ed utente amministratore di eseguire le operazioni di base che permettono di utilizzare l'applicativo. Questo comprende le operazioni di base di autenticazione (registrazione, login, logout), le operazioni di base per l'utente (visualizzazione prodotti, aggiunta al carrello) e le operazioni di base di gestione dell'applicativo eseguibili dall'amministratore (
 
 ## Sprint Planning
 
