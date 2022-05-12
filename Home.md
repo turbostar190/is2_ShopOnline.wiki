@@ -1,1 +1,1 @@
-Welcome to the is2_ShopOnline wiki!
+Utilizza il menù laterale per navigare nella wiki
