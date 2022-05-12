@@ -16,4 +16,7 @@ Come strategia di branching applicheremo la seguente struttura:
 
 ## Definizione di _done_
 
-TODO
+- Codice adeguamente commentato
+- Codice revisionato da un altro membro del team
+- Devono essere fatti tutti i commit e merge del codice nel rispettivo VCS
+- La documentazione deve essere scritta e revisionata
