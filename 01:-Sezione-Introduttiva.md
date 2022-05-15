@@ -1,12 +1,12 @@
 ## Team members
 * Cucino Federico 
-  * federico.cucino@studenti.unitn.it 
+  * 209458  
   * [@turbostar190](https://github.com/turbostar190 "github.com")
 * Giacopuzzi Marco 
-  * marco.giacopuzzi@studenti.unitn.it 
+  * 209655  
   * [@mgiacopu](https://github.com/mgiacopu "github.com")
 * Girlanda Francesco
-  * francesco.girlanda@studenti.unitn.it 
+  * 209576  
   * [@FraGirla](https://github.com/FraGirla "github.com")
 
 ## Project Idea
@@ -17,7 +17,6 @@ Si possono selezionare i prodotti da acquistare, eventualmente cercandoli o filt
 L’amministratore gestisce gli articoli e conferma oppure rifiuta gli ordini, oltre a poter visualizzare uno storico degli ordini effettuati da ogni utente.  
 
 ## Links
-- [Github repository](https://github.com/turbostar190/is2_ShopOnline "github.com")
 - [Apiary](https://is2shoponline.docs.apiary.io/ "is2shoponline.docs.apiary.io")
 - [Heroku](https://is2shoponline.herokuapp.com/ "is2shoponline.herokuapp.com")
 
