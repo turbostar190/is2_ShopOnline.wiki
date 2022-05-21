@@ -9,7 +9,7 @@ Questo comprende le operazioni di base di autenticazione (registrazione, login, 
 
 ## Test Cases
 
-TODO
+[Test Cases Spreadsheet](https://docs.google.com/spreadsheets/d/1EXgUwBpkz5JyBmvoLwP_bPVBFCC2G2JtCGq7HFuNaig/edit?usp=sharing)
 
 ## Sprint review
 
