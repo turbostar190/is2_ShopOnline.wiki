@@ -1,6 +1,12 @@
 ## Organizzazione repository
 
-TODO
+- `public` è la cartella che contiene il frontend del progetto.
+- `src` contiene il codice sorgente per il backend del progetto.
+  - `controllers` contiene la logica vera e propria degli endpoints.
+  - `middleware` contiene delle funzioni ausiliari dalle quali la richiesta dovrebbe passare prima di essere gestita dai controllers.
+  - `models` contiene la definizione formale dei modelli di dati per il database.
+  - `routes` contiene la definizione degli endpoints e la loro associazione con le funzioni di middleware e i controllers.
+- `uploads` è una cartella per il salvataggio temporaneo delle immagini prima del caricamento su database.
 
 ## Strategia di Branching
 
