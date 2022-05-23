@@ -18,6 +18,4 @@ L’amministratore gestisce gli articoli e conferma oppure rifiuta gli ordini, o
 
 ## Links
 - [Apiary](https://is2shoponline.docs.apiary.io/ "is2shoponline.docs.apiary.io")
-- [Heroku](https://is2shoponline.herokuapp.com/ "is2shoponline.herokuapp.com")
-
 
