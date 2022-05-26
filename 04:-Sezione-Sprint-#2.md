@@ -1,6 +1,7 @@
 ## Goal
 
-(Inserire breve descrizione del goal dello sprint)  
+Durante il primo sprint si è cercato di sviluppare le minime funzionalità per poter utilizzare il prodotto in modo finito.
+L'obbiettivo di questo sprint successivo è estendere il prodotto minimo consegnato alla fine del primo sprint aggiungendo funzionalità accessorie e utili per il cliente e per l'amministratore. Tra queste troviamo le funzionalità per agevolare la ricerca (sorting prodotti, ricerca testuale prodotti, ricerca per categoria), le funzionalità per estendere le azioni disponibili all'utente e amministratore (scelta dell'indirizzo, aggiunta al carrello in quantità personalizzata, eliminazione prodotti dal carrello ed eliminazione prodotti) e aggiungere viste ai vari utenti (pagina di dettaglio del prodotto, storico ordini completati ed in attesa) 
 
 ## Sprint Planning
 
