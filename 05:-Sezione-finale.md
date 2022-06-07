@@ -9,6 +9,8 @@ Il database comunica con backend Node attraversa una libreria specifica denomina
 
 Il deploy finale avviene sull'infrastruttura Heroku tramite una Github Actions, avviata automaticamente ad ogni _push_ oppure _pull request_ sulla branch `master`. Vengono prima eseguiti i test e solo successivamente, se non sono riportati errori, il _job_ di _release_ completa l'aggiornamento remoto. In meno di un paio di minuti si ha quindi la verifica del lavoro svolto sui test pre-definiti e la nuova versione online.
 
+![Infrastruttura](https://user-images.githubusercontent.com/66215169/172448269-9a2a9997-8024-4e0d-8c7c-243a6a4badd6.jpeg)
+
 ## Conclusioni
 
 Il team è rimasto sorpreso dalle nuove tecnologie portate a conoscenza da questo corso, che sicuramente verranno applicate dapprima in ambito personale e successivamente proposte, se non già previste, in ambito lavorativo.
