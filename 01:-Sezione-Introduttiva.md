@@ -17,6 +17,7 @@ Si possono selezionare i prodotti da acquistare, eventualmente cercandoli o filt
 L’amministratore gestisce gli articoli e conferma oppure rifiuta gli ordini, oltre a poter visualizzare uno storico degli ordini effettuati da ogni utente.  
 
 ## Links
-- [Apiary](https://is2shoponline.docs.apiary.io/ "is2shoponline.docs.apiary.io")
+- [API Docs](http://is2shoponline.herokuapp.com/api/docs "is2shoponline.herokuapp.com")
 - [Heroku](https://is2shoponline.herokuapp.com/ "is2shoponline.herokuapp.com")
+- [Apiary (errata visualizzazione dei parametri)](https://is2shoponline.docs.apiary.io/ "is2shoponline.docs.apiary.io")
 
