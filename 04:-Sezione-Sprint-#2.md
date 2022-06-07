@@ -11,12 +11,13 @@ Tra queste troviamo:
 
 Inizialmente sono state calcolate le estimate dei task e la capacity dei vari membri del team. Le task sono state suddivise omogeneamente tra i membri del gruppo pur mantentendo una certa diversità nell'assegnamento. Durante lo sprint, è stata incentivata la collaborazione e l'aiuto continuo tra i membri del gruppo. In particolare, durante il daily scrum meeting si è avuta la possibilità di conoscere quali membri del team stavano avendo delle difficoltà, soprattutto durante implementazione di alcune funzionalità. Una volta trovata una difficoltà, il membro del team veniva affiancato da un altro per risolverla più velocemente. Lo sprint backlog è stato costantemente aggiornato con le task eseguite e il relativo sforzo di ogni membro.
 
-[Sprint Backlog #2](https://drive.google.com/file/ "drive.google.com")
+[Sprint Backlog #2](https://drive.google.com/file/d/1sWUdzgcn80mNVqmiOw1VnaeUFrNIyKTG/view?usp=sharing "drive.google.com")
 
 ## Test Cases
 
 (Inserire link allo spreadsheet dei test cases per lo sprint)  
-[Test Cases](https://drive.google.com/file/ "drive.google.com")
+[Test Cases Backend](https://drive.google.com/file/d/1P6TnNngPRo4D_z1jg8CzyXXyWzYsSL3D/view?usp=sharing "drive.google.com")  
+[Test Cases Frontend (sprint #1)](https://drive.google.com/file/d/1on5_9axU24Z8mjoXY7GYY2q3a_XAtiM1/view?usp=sharing "drive.google.com")  
 
 ## Sprint review
 
