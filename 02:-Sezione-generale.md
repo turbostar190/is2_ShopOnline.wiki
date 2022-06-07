@@ -5,8 +5,12 @@
   - `controllers` contiene la logica vera e propria degli endpoints.
   - `middleware` contiene delle funzioni ausiliari dalle quali la richiesta dovrebbe passare prima di essere gestita dai controllers.
   - `models` contiene la definizione formale dei modelli di dati per il database.
-  - `routes` contiene la definizione degli endpoints e la loro associazione con le funzioni di middleware e i controllers.
-- `uploads` è una cartella per il salvataggio temporaneo delle immagini prima del caricamento su database.
+  - `routes` contiene la definizione degli endpoints e la loro associazione con le funzioni di middleware e i controllers.  
+- `uploads` è una cartella per il salvataggio temporaneo delle immagini prima del caricamento su database   
+- `__test__` è la cartella che contiene i test.  
+- `.jest` è la di configurazione di Jest.    
+- `.github/workflows` è la cartella che contiene le github actions.  
+
 
 ## Strategia di Branching
 

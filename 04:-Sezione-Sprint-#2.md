@@ -15,7 +15,6 @@ Inizialmente sono state calcolate le estimate dei task e la capacity dei vari me
 
 ## Test Cases
 
-(Inserire link allo spreadsheet dei test cases per lo sprint)  
 [Test Cases Backend](https://drive.google.com/file/d/1P6TnNngPRo4D_z1jg8CzyXXyWzYsSL3D/view?usp=sharing "drive.google.com")  
 [Test Cases Frontend (sprint #1)](https://drive.google.com/file/d/1on5_9axU24Z8mjoXY7GYY2q3a_XAtiM1/view?usp=sharing "drive.google.com")  
 
