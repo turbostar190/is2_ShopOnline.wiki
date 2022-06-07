@@ -20,7 +20,7 @@ La versione del codice che si ha a fine sprint sarà integrata da `develop` a `m
 
 ## Product backlog
 
-[Backlog Milestone #4](https://drive.google.com/file/d/1Zv04K9ttz-CSNWH6eLtATkX_d3tdJE5G/view?usp=sharing)
+[Backlog Milestone #4](https://drive.google.com/file/d/1WgjixvrA83g1nlMiaQYJ_z-drTkkTgjU/view?usp=sharing "drive.google.com")
 
 ## Definizione di _"done"_
 
