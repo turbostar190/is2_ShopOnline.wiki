@@ -9,10 +9,8 @@ Tra queste troviamo:
 
 ## Sprint Planning
 
-Durante lo sprint planning iniziale il team si è riunito per questa riunione organizzativa dello sprint in arrivo.  
-Rispetto a quanto indicato nell'ultimo "Product Backlog refinement", la user story "Pagina info prodotto" è stata nuovamente cambiata, su esigenza del Product Owner, con una nuova story "Modificare la quantità di un prodotto dal carrello" autoesplicativa.
+Inizialmente sono state calcolate le estimate dei task e la capacity dei vari membri del team. Le task sono state suddivise omogeneamente tra i membri del gruppo pur mantentendo una certa diversità nell'assegnamento. Durante lo sprint, è stata incentivata la collaborazione e l'aiuto continuo tra i membri del gruppo. In particolare, durante il daily scrum meeting si è avuta la possibilità di conoscere quali membri del team stavano avendo delle difficoltà, soprattutto durante implementazione di alcune funzionalità. Una volta trovata una difficoltà, il membro del team veniva affiancato da un altro per risolverla più velocemente. Lo sprint backlog è stato costantemente aggiornato con le task eseguite e il relativo sforzo di ogni membro.
 
-(Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart)  
 [Sprint Backlog #2](https://drive.google.com/file/ "drive.google.com")
 
 ## Test Cases
@@ -22,14 +20,19 @@ Rispetto a quanto indicato nell'ultimo "Product Backlog refinement", la user sto
 
 ## Sprint review
 
-(Commentare aspetti rilevanti del meeting: demo e discussione successiva)  
+Durante il review dello sprint si è controllato che il team avesse implementato tutte le funzionalità richieste nelle user stories.
+Dopo aver fatto ciò sono stati revisionati i test cases aggiungendone di nuovi per comprire quelle parte di codice che prima non venivano raggiunte.
+Una volta verificata la correttezza e completezza dei test cases si è proceduto a fare il merge sul branch master e successivamente deploy su Heroku.
 
-Tutte le task di ogni user stories in programma per lo sprint n.2 sono state completate. 
 
 ## Product Backlog refinement
 
-(Commentare aspetti rilevanti del meeting e variazioni al product backlog)
+Rispetto a quanto indicato nell'ultimo "Product Backlog refinement", la user story "Pagina info prodotto" è stata nuovamente cambiata, su esigenza del Product Owner, con una nuova story "Modificare la quantità di un prodotto dal carrello" autoesplicativa. Tutte le altre user stories sono rimaste inviariate a quanto detto in precedenza. 
+
 
 ## Sprint retrospective
 
-(Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)  
+Il team si ritiene soddisfatto dello svolgimento dello sprint 2. Tutte le user stories sono state completate e il prodotto è stato terminato con successo.
+Durante questo sprint, dopo l'accorgimento del precedente, la stima degli estimate si è rilevata più accurata portando ad una migliore organizzazione.
+Il team si ritiene soddisfatto in modo particolare dell'utilizzo di Git. L'organizzazione delle branch si è rivelata particolarmente utile per lo sviluppo concorrente, soprattutto per le task che venivano svolte da più membri.
+
